@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="396" viewBox="0 0 840 198" role="img">
+<title>一次重启，三项独立核验</title>
+<rect x="0" y="0" width="840" height="198" fill="#111635" rx="12"/>
+<rect x="1" y="1" width="838" height="196" fill="none" stroke="#ae4b80" stroke-width="1" rx="12"/>
+<text x="25" y="33" font-size="21" font-weight="600" fill="#fff3e1" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="start">一次重启，三项独立核验</text>
+<text x="814" y="32" font-size="15" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="end">示意流程</text>
+<text x="24" y="94" font-size="16" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="start">管理面与回读</text>
+<text x="24" y="128" font-size="16" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="start">N2 信令</text>
+<text x="24" y="162" font-size="16" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="start">终端数据业务</text>
+<text x="271" y="61" font-size="15" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已接收请求</text>
+<rect x="200" y="73" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="272" y="92" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<rect x="200" y="107" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="272" y="126" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<rect x="200" y="141" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="272" y="160" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<text x="425" y="61" font-size="15" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">配置回读一致</text>
+<rect x="354" y="73" width="144" height="28" fill="#164449" rx="5"/>
+<text x="426" y="92" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+<rect x="354" y="107" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="426" y="126" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<rect x="354" y="141" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="426" y="160" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<text x="579" y="61" font-size="15" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">N2 已恢复</text>
+<rect x="508" y="73" width="144" height="28" fill="#164449" rx="5"/>
+<text x="580" y="92" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+<rect x="508" y="107" width="144" height="28" fill="#164449" rx="5"/>
+<text x="580" y="126" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+<rect x="508" y="141" width="144" height="28" fill="#302a50" rx="5"/>
+<text x="580" y="160" font-size="14" font-weight="600" fill="#bfcae3" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">待核验</text>
+<text x="733" y="61" font-size="15" font-weight="600" fill="#f2f1fa" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">终端已验证</text>
+<rect x="662" y="73" width="144" height="28" fill="#164449" rx="5"/>
+<text x="734" y="92" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+<rect x="662" y="107" width="144" height="28" fill="#164449" rx="5"/>
+<text x="734" y="126" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+<rect x="662" y="141" width="144" height="28" fill="#164449" rx="5"/>
+<text x="734" y="160" font-size="14" font-weight="600" fill="#8ef2d2" font-family="Arial,'Helvetica Neue',sans-serif" text-anchor="middle">已确认</text>
+</svg>

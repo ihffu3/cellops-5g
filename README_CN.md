@@ -1,8 +1,14 @@
-# CellOps · 5G 小区自动配置与编排平台
+<img src="docs/visual/banner.svg" width="100%" alt="CellOps · 5G 小区自动配置与编排平台" />
 
-[English](README.md) · [断连恢复案例](docs/recovery.md) · [祝宇畅](https://github.com/ihffu3)
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="docs/recovery.md">断连恢复案例</a> &nbsp;·&nbsp; <a href="#一次配置变更如何验收">验收清单</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">祝宇畅</a></p>
+
+<h1 align="center">CellOps · 5G 小区自动配置与编排平台</h1>
+
+<p align="center"><strong>5G SA</strong>　·　Open5GS　·　gNB　·　Python 与 Qt 桌面工具</p>
 
 基站管理页面已经可以打开，终端为什么还上不了网？管理面恢复时，基站到核心网的 N2 连接可能还在重建。CellOps 将**参数回读、控制面恢复、终端业务验证**分别记录，便于定位故障所在的环节。
+
+<img src="docs/visual/recovery-cn.svg" width="100%" alt="示例中依次核对请求确认、管理面回读、N2 连接与终端数据业务。" />
 
 我独立开发了面向自建 5G SA 网络的 Windows 桌面工具。控制台基于 Python 与 PySide6，通过 SSH 和基站 Web 接口协调 Open5GS 与 gNB 配置，并用 SQLite 保存操作记录。
 
